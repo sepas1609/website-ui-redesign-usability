@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduLib — Website UI Redesign (Responsive Prototype)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Prototype Toolbar -->
+  <div class="proto-bar">
+    <div class="proto-title">
+      <strong>EduLib UI Redesign</strong>
+      <span>Heuristic-Driven &amp; Responsive</span>
+    </div>
+    <div class="proto-controls">
+      <button id="view-live" class="pbtn active" type="button">Live Responsive Site</button>
+      <button id="view-artifacts" class="pbtn" type="button">Before / After &amp; Style Guide</button>
+      <span class="divider"></span>
+      <button id="vp-desktop" class="pbtn vp-btn active" type="button">Desktop</button>
+      <button id="vp-tablet" class="pbtn vp-btn" type="button">Tablet (768px)</button>
+      <button id="vp-mobile" class="pbtn vp-btn" type="button">Mobile (390px)</button>
+    </div>
+  </div>
+
+  <!-- Live Responsive Prototype Container -->
+  <div id="live-stage" class="live-stage">
+    <div id="viewport-frame" class="viewport-frame desktop">
+      <header class="site-header">
+        <div class="brand">
+          <div class="brand-mark">E</div>
+          <span class="brand-name">EduLib</span>
+        </div>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#catalog" class="nav-link active">Catalog</a>
+          <a href="#reserves" class="nav-link">Course Reserves</a>
+          <a href="#loans" class="nav-link">My Loans</a>
+        </nav>
+        <div class="header-actions">
+          <button id="auth-btn" class="btn-primary" type="button">Sign In</button>
+        </div>
+      </header>
+
+      <main class="site-main">
+        <section class="hero-card">
+          <h1>Find Academic Resources in Seconds</h1>
+          <p>Search 120,000+ textbooks, peer-reviewed journals, and course reserves</p>
+          <div class="search-row">
+            <input id="search-input" type="search" placeholder="Search by title, author, or call number..." aria-label="Search catalog">
+            <button id="search-btn" class="btn-primary" type="button">Search</button>
+          </div>
+          <div id="filter-chips" class="chips-row">
+            <button class="chip active" data-filter="All" type="button">All Resources</button>
+            <button class="chip" data-filter="Textbooks" type="button">Textbooks</button>
+            <button class="chip" data-filter="Journals" type="button">Journals</button>
+            <button class="chip" data-filter="Course Reserves" type="button">Course Reserves</button>
+            <button class="chip" data-filter="Available" type="button">Available Now</button>
+          </div>
+        </section>
+
+        <section class="results-section">
+          <div class="results-header">
+            <h2>Popular Course Reserves</h2>
+            <span id="results-count" class="results-count"></span>
+          </div>
+          <div id="cards-grid" class="cards-grid"></div>
+        </section>
+      </main>
+
+      <!-- Mobile Sticky Bottom Nav -->
+      <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+        <button class="mnav-item active" type="button">Catalog</button>
+        <button class="mnav-item" type="button">Reserves</button>
+        <button class="mnav-item" type="button">Loans</button>
+        <button id="mnav-account" class="mnav-item" type="button">Account</button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Before / After & Style Guide Gallery -->
+  <section id="artifacts-stage" class="artifacts-stage hidden">
+    <div class="artifact-card">
+      <h2>01 — Legacy Website (Before) &amp; Heuristic Callouts</h2>
+      <img src="../assets/svg/01-before-legacy-desktop.svg" alt="Before Legacy Desktop UI">
+    </div>
+    <div class="artifact-card">
+      <h2>02 — Mood Board &amp; Design System Style Guide</h2>
+      <img src="../assets/svg/02-moodboard-style-guide.svg" alt="Mood Board and Style Guide">
+    </div>
+    <div class="artifact-card">
+      <h2>03 — High-Fidelity Desktop Redesign</h2>
+      <img src="../assets/svg/03-hifi-desktop-redesign.svg" alt="High-Fidelity Desktop Redesign">
+    </div>
+    <div class="artifact-row">
+      <div class="artifact-card">
+        <h2>04 — High-Fidelity Mobile Redesign (390 &times; 844)</h2>
+        <img class="mobile-svg" src="../assets/svg/04-hifi-mobile-redesign.svg" alt="High-Fidelity Mobile Redesign">
+      </div>
+      <div class="artifact-card">
+        <h2>05 — Responsive Grid Comparison</h2>
+        <img src="../assets/svg/05-responsive-comparison.svg" alt="Responsive Layout Comparison">
+      </div>
+    </div>
+  </section>
+
+  <!-- Sign-In / Detail Modal -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title">Modal</h3>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
