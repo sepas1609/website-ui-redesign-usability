@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>03 High-Fidelity Desktop Redesign</title>
+  <rect width="1280" height="800" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1280" height="64" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="64" y="16" width="32" height="32" rx="8" fill="#4F46E5"/>
+  <text x="80" y="37" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">E</text>
+  <text x="108" y="38" font-size="18" font-weight="700" fill="#0F172A">EduLib</text>
+  <text x="240" y="37" font-size="14" font-weight="600" fill="#4F46E5">Catalog</text>
+  <text x="328" y="37" font-size="14" font-weight="500" fill="#475569">Course Reserves</text>
+  <text x="468" y="37" font-size="14" font-weight="500" fill="#475569">My Loans</text>
+  <text x="564" y="37" font-size="14" font-weight="500" fill="#475569">Study Rooms</text>
+  <rect x="1108" y="14" width="108" height="36" rx="8" fill="#4F46E5"/>
+  <text x="1162" y="37" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">Sign In</text>
+  <rect x="64" y="92" width="1152" height="206" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="640" y="144" text-anchor="middle" font-size="30" font-weight="700" fill="#0F172A">Find Academic Resources in Seconds</text>
+  <text x="640" y="172" text-anchor="middle" font-size="14" fill="#475569">Search 120,000+ textbooks, peer-reviewed journals, and course reserves</text>
+  <rect x="290" y="196" width="580" height="48" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="314" y="225" font-size="14" fill="#94A3B8">Search by title, author, course code, or ISBN...</text>
+  <rect x="882" y="196" width="108" height="48" rx="10" fill="#4F46E5"/>
+  <text x="936" y="225" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Search</text>
+  <rect x="340" y="256" width="119" height="28" rx="14" fill="#EEF2FF" stroke="#4F46E5"/>
+  <text x="399" y="274" text-anchor="middle" font-size="12" font-weight="600" fill="#4F46E5">All Resources</text>
+  <rect x="469" y="256" width="91" height="28" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="514" y="274" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Textbooks</text>
+  <rect x="570" y="256" width="84" height="28" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="612" y="274" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Journals</text>
+  <rect x="664" y="256" width="133" height="28" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="730" y="274" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Course Reserves</text>
+  <rect x="807" y="256" width="119" height="28" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="866" y="274" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Available Now</text>
+  <text x="64" y="338" font-size="18" font-weight="700" fill="#0F172A">Popular Course Reserves</text>
+  <text x="1216" y="338" text-anchor="end" font-size="13" font-weight="600" fill="#4F46E5">Showing 6 of 42</text>
+  <rect x="64" y="358" width="368" height="184" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="84" y="378" width="64" height="90" rx="8" fill="#EEF2FF" stroke="#CBD5E1"/>
+  <rect x="96" y="394" width="40" height="6" rx="3" fill="#4F46E5"/>
+  <rect x="96" y="406" width="26" height="5" rx="2.5" fill="#94A3B8"/>
+  <text x="164" y="396" font-size="15" font-weight="700" fill="#0F172A">Introduction to Algorithms</text>
+  <text x="164" y="418" font-size="12" fill="#475569">T. Cormen • QA76.6</text>
+  <rect x="164" y="434" width="78" height="24" rx="12" fill="#ECFDF5"/>
+  <text x="203" y="450" text-anchor="middle" font-size="11" font-weight="600" fill="#065F46">Available</text>
+  <line x1="84" y1="484" x2="412" y2="484" stroke="#F1F5F9"/>
+  <rect x="84" y="496" width="154" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="161" y="516" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Details</text>
+  <rect x="254" y="496" width="158" height="32" rx="8" fill="#4F46E5"/>
+  <text x="333" y="516" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Reserve Copy</text>
+  <rect x="456" y="358" width="368" height="184" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="476" y="378" width="64" height="90" rx="8" fill="#E0E7FF" stroke="#CBD5E1"/>
+  <rect x="488" y="394" width="40" height="6" rx="3" fill="#4F46E5"/>
+  <rect x="488" y="406" width="26" height="5" rx="2.5" fill="#94A3B8"/>
+  <text x="556" y="396" font-size="15" font-weight="700" fill="#0F172A">Designing Data-Intensive Apps</text>
+  <text x="556" y="418" font-size="12" fill="#475569">M. Kleppmann • QA76.9</text>
+  <rect x="556" y="434" width="78" height="24" rx="12" fill="#ECFDF5"/>
+  <text x="595" y="450" text-anchor="middle" font-size="11" font-weight="600" fill="#065F46">Available</text>
+  <line x1="476" y1="484" x2="804" y2="484" stroke="#F1F5F9"/>
+  <rect x="476" y="496" width="154" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="553" y="516" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Details</text>
+  <rect x="646" y="496" width="158" height="32" rx="8" fill="#4F46E5"/>
+  <text x="725" y="516" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Reserve Copy</text>
+  <rect x="848" y="358" width="368" height="184" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="868" y="378" width="64" height="90" rx="8" fill="#FEF3C7" stroke="#CBD5E1"/>
+  <rect x="880" y="394" width="40" height="6" rx="3" fill="#4F46E5"/>
+  <rect x="880" y="406" width="26" height="5" rx="2.5" fill="#94A3B8"/>
+  <text x="948" y="396" font-size="15" font-weight="700" fill="#0F172A">Pattern Recognition &amp; ML</text>
+  <text x="948" y="418" font-size="12" fill="#475569">C. Bishop • Q327.B5</text>
+  <rect x="948" y="434" width="78" height="24" rx="12" fill="#FFFBEB"/>
+  <text x="987" y="450" text-anchor="middle" font-size="11" font-weight="600" fill="#B45309">Waitlist</text>
+  <line x1="868" y1="484" x2="1196" y2="484" stroke="#F1F5F9"/>
+  <rect x="868" y="496" width="154" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="945" y="516" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Details</text>
+  <rect x="1038" y="496" width="158" height="32" rx="8" fill="#4F46E5"/>
+  <text x="1117" y="516" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Reserve Copy</text>
+  <rect x="64" y="562" width="368" height="184" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="84" y="582" width="64" height="90" rx="8" fill="#DCFCE7" stroke="#CBD5E1"/>
+  <rect x="96" y="598" width="40" height="6" rx="3" fill="#4F46E5"/>
+  <rect x="96" y="610" width="26" height="5" rx="2.5" fill="#94A3B8"/>
+  <text x="164" y="600" font-size="15" font-weight="700" fill="#0F172A">Operating System Concepts</text>
+  <text x="164" y="622" font-size="12" fill="#475569">A. Silberschatz • QA76.7</text>
+  <rect x="164" y="638" width="78" height="24" rx="12" fill="#ECFDF5"/>
+  <text x="203" y="654" text-anchor="middle" font-size="11" font-weight="600" fill="#065F46">Available</text>
+  <line x1="84" y1="688" x2="412" y2="688" stroke="#F1F5F9"/>
+  <rect x="84" y="700" width="154" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="161" y="720" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Details</text>
+  <rect x="254" y="700" width="158" height="32" rx="8" fill="#4F46E5"/>
+  <text x="333" y="720" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Reserve Copy</text>
+  <rect x="456" y="562" width="368" height="184" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="476" y="582" width="64" height="90" rx="8" fill="#F3E8FF" stroke="#CBD5E1"/>
+  <rect x="488" y="598" width="40" height="6" rx="3" fill="#4F46E5"/>
+  <rect x="488" y="610" width="26" height="5" rx="2.5" fill="#94A3B8"/>
+  <text x="556" y="600" font-size="15" font-weight="700" fill="#0F172A">Human-Computer Interaction</text>
+  <text x="556" y="622" font-size="12" fill="#475569">A. Dix • QA76.9.H85</text>
+  <rect x="556" y="638" width="78" height="24" rx="12" fill="#ECFDF5"/>
+  <text x="595" y="654" text-anchor="middle" font-size="11" font-weight="600" fill="#065F46">Available</text>
+  <line x1="476" y1="688" x2="804" y2="688" stroke="#F1F5F9"/>
+  <rect x="476" y="700" width="154" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="553" y="720" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Details</text>
+  <rect x="646" y="700" width="158" height="32" rx="8" fill="#4F46E5"/>
+  <text x="725" y="720" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Reserve Copy</text>
+  <rect x="848" y="562" width="368" height="184" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="868" y="582" width="64" height="90" rx="8" fill="#FCE7F3" stroke="#CBD5E1"/>
+  <rect x="880" y="598" width="40" height="6" rx="3" fill="#4F46E5"/>
+  <rect x="880" y="610" width="26" height="5" rx="2.5" fill="#94A3B8"/>
+  <text x="948" y="600" font-size="15" font-weight="700" fill="#0F172A">Database System Concepts</text>
+  <text x="948" y="622" font-size="12" fill="#475569">H. Korth • QA76.9.D3</text>
+  <rect x="948" y="638" width="78" height="24" rx="12" fill="#FFFBEB"/>
+  <text x="987" y="654" text-anchor="middle" font-size="11" font-weight="600" fill="#B45309">Waitlist</text>
+  <line x1="868" y1="688" x2="1196" y2="688" stroke="#F1F5F9"/>
+  <rect x="868" y="700" width="154" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="945" y="720" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Details</text>
+  <rect x="1038" y="700" width="158" height="32" rx="8" fill="#4F46E5"/>
+  <text x="1117" y="720" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Reserve Copy</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>04 High-Fidelity Mobile Redesign</title>
+  <rect width="390" height="844" rx="28" fill="#F8FAFC" stroke="#334155" stroke-width="2"/>
+  <text x="26" y="28" font-size="13" font-weight="600" fill="#0F172A">9:41</text>
+  <rect x="344" y="17" width="22" height="11" rx="2.5" fill="none" stroke="#0F172A" stroke-width="1.4"/>
+  <rect x="346" y="19" width="15" height="7" rx="1" fill="#0F172A"/>
+  <rect x="1" y="42" width="388" height="54" fill="#FFFFFF"/>
+  <line x1="1" y1="96" x2="389" y2="96" stroke="#E2E8F0"/>
+  <rect x="20" y="53" width="28" height="28" rx="7" fill="#4F46E5"/>
+  <text x="34" y="72" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">E</text>
+  <text x="56" y="73" font-size="17" font-weight="700" fill="#0F172A">EduLib</text>
+  <rect x="294" y="52" width="76" height="32" rx="8" fill="#4F46E5"/>
+  <text x="332" y="72" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Sign In</text>
+  <text x="20" y="128" font-size="22" font-weight="700" fill="#0F172A">Find Academic Resources</text>
+  <rect x="20" y="144" width="350" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="36" y="171" font-size="13" fill="#94A3B8">Search title, author, or ISBN...</text>
+  <rect x="20" y="202" width="66" height="32" rx="16" fill="#EEF2FF" stroke="#4F46E5"/>
+  <text x="53" y="222" text-anchor="middle" font-size="12" font-weight="600" fill="#4F46E5">All</text>
+  <rect x="94" y="202" width="90" height="32" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="139" y="222" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Textbooks</text>
+  <rect x="192" y="202" width="84" height="32" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="234" y="222" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Journals</text>
+  <rect x="284" y="202" width="86" height="32" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="327" y="222" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Reserves</text>
+  <text x="20" y="264" font-size="15" font-weight="700" fill="#0F172A">Popular Course Reserves</text>
+  <rect x="20" y="280" width="350" height="142" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="34" y="296" width="54" height="72" rx="8" fill="#EEF2FF" stroke="#CBD5E1"/>
+  <text x="102" y="314" font-size="14" font-weight="700" fill="#0F172A">Introduction to Algorithms</text>
+  <text x="102" y="334" font-size="12" fill="#475569">T. Cormen • QA76.6</text>
+  <rect x="102" y="346" width="74" height="22" rx="11" fill="#ECFDF5"/>
+  <text x="139" y="361" text-anchor="middle" font-size="11" font-weight="600" fill="#065F46">Available</text>
+  <rect x="34" y="378" width="154" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="111" y="398" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Details</text>
+  <rect x="198" y="378" width="158" height="32" rx="8" fill="#4F46E5"/>
+  <text x="277" y="398" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Reserve</text>
+  <rect x="20" y="436" width="350" height="142" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="34" y="452" width="54" height="72" rx="8" fill="#E0E7FF" stroke="#CBD5E1"/>
+  <text x="102" y="470" font-size="14" font-weight="700" fill="#0F172A">Designing Data-Intensive Apps</text>
+  <text x="102" y="490" font-size="12" fill="#475569">M. Kleppmann • QA76.9</text>
+  <rect x="102" y="502" width="74" height="22" rx="11" fill="#ECFDF5"/>
+  <text x="139" y="517" text-anchor="middle" font-size="11" font-weight="600" fill="#065F46">Available</text>
+  <rect x="34" y="534" width="154" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="111" y="554" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Details</text>
+  <rect x="198" y="534" width="158" height="32" rx="8" fill="#4F46E5"/>
+  <text x="277" y="554" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Reserve</text>
+  <rect x="20" y="592" width="350" height="142" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="34" y="608" width="54" height="72" rx="8" fill="#FEF3C7" stroke="#CBD5E1"/>
+  <text x="102" y="626" font-size="14" font-weight="700" fill="#0F172A">Pattern Recognition &amp; ML</text>
+  <text x="102" y="646" font-size="12" fill="#475569">C. Bishop • Q327.B5</text>
+  <rect x="102" y="658" width="74" height="22" rx="11" fill="#FFFBEB"/>
+  <text x="139" y="673" text-anchor="middle" font-size="11" font-weight="600" fill="#B45309">Waitlist</text>
+  <rect x="34" y="690" width="154" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="111" y="710" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Details</text>
+  <rect x="198" y="690" width="158" height="32" rx="8" fill="#4F46E5"/>
+  <text x="277" y="710" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Reserve</text>
+  <rect x="1" y="760" width="388" height="83" fill="#FFFFFF"/>
+  <line x1="1" y1="760" x2="389" y2="760" stroke="#E2E8F0"/>
+  <rect x="38" y="772" width="20" height="20" rx="5" fill="#4F46E5"/>
+  <text x="48" y="808" text-anchor="middle" font-size="11" font-weight="600" fill="#4F46E5">Catalog</text>
+  <rect x="136" y="772" width="20" height="20" rx="5" fill="#94A3B8"/>
+  <text x="146" y="808" text-anchor="middle" font-size="11" font-weight="600" fill="#94A3B8">Reserves</text>
+  <rect x="234" y="772" width="20" height="20" rx="5" fill="#94A3B8"/>
+  <text x="244" y="808" text-anchor="middle" font-size="11" font-weight="600" fill="#94A3B8">Loans</text>
+  <rect x="332" y="772" width="20" height="20" rx="5" fill="#94A3B8"/>
+  <text x="342" y="808" text-anchor="middle" font-size="11" font-weight="600" fill="#94A3B8">Account</text>
+  <rect x="128" y="828" width="134" height="5" rx="2.5" fill="#475569"/>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>02 Mood Board and Style Guide</title>
+  <rect width="1280" height="760" fill="#F8FAFC"/>
+  <rect x="40" y="32" width="1200" height="72" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="68" y="66" font-size="22" font-weight="700" fill="#0F172A">EduLib Redesign — Mood Board &amp; Style Guide</text>
+  <text x="68" y="88" font-size="13" fill="#475569">Theme: Modern Academic Clarity • WCAG AA/AAA Verified • 4px Spacing System</text>
+  <rect x="40" y="124" width="584" height="300" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="68" y="158" font-size="16" font-weight="700" fill="#0F172A">Color Tokens &amp; Contrast</text>
+  <rect x="68" y="180" width="164" height="96" rx="10" fill="#4F46E5" stroke="#CBD5E1"/>
+  <text x="80" y="208" font-size="13" font-weight="700" fill="#FFFFFF">Brand Primary</text>
+  <text x="80" y="228" font-size="12" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#FFFFFF">#4F46E5</text>
+  <text x="80" y="256" font-size="11" font-weight="600" fill="#FFFFFF">6.3:1 AA+</text>
+  <rect x="248" y="180" width="164" height="96" rx="10" fill="#0F172A" stroke="#CBD5E1"/>
+  <text x="260" y="208" font-size="13" font-weight="700" fill="#FFFFFF">Text Primary</text>
+  <text x="260" y="228" font-size="12" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#FFFFFF">#0F172A</text>
+  <text x="260" y="256" font-size="11" font-weight="600" fill="#FFFFFF">17.4:1 AAA</text>
+  <rect x="428" y="180" width="164" height="96" rx="10" fill="#475569" stroke="#CBD5E1"/>
+  <text x="440" y="208" font-size="13" font-weight="700" fill="#FFFFFF">Text Secondary</text>
+  <text x="440" y="228" font-size="12" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#FFFFFF">#475569</text>
+  <text x="440" y="256" font-size="11" font-weight="600" fill="#FFFFFF">7.5:1 AAA</text>
+  <rect x="68" y="294" width="164" height="96" rx="10" fill="#059669" stroke="#CBD5E1"/>
+  <text x="80" y="322" font-size="13" font-weight="700" fill="#FFFFFF">Available</text>
+  <text x="80" y="342" font-size="12" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#FFFFFF">#059669</text>
+  <text x="80" y="370" font-size="11" font-weight="600" fill="#FFFFFF">Status Pill</text>
+  <rect x="248" y="294" width="164" height="96" rx="10" fill="#B45309" stroke="#CBD5E1"/>
+  <text x="260" y="322" font-size="13" font-weight="700" fill="#FFFFFF">Waitlist</text>
+  <text x="260" y="342" font-size="12" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#FFFFFF">#B45309</text>
+  <text x="260" y="370" font-size="11" font-weight="600" fill="#FFFFFF">5.0:1 AA</text>
+  <rect x="428" y="294" width="164" height="96" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="440" y="322" font-size="13" font-weight="700" fill="#0F172A">Canvas BG</text>
+  <text x="440" y="342" font-size="12" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0F172A">#F8FAFC</text>
+  <text x="440" y="370" font-size="11" font-weight="600" fill="#0F172A">Surface</text>
+  <rect x="656" y="124" width="584" height="300" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="684" y="158" font-size="16" font-weight="700" fill="#0F172A">Typography Scale (Inter + JetBrains Mono)</text>
+  <text x="684" y="206" font-size="28" font-weight="700" fill="#0F172A">Display H1 — 32px Bold</text>
+  <text x="684" y="244" font-size="20" font-weight="700" fill="#0F172A">Section H2 — 20px Bold</text>
+  <text x="684" y="280" font-size="16" font-weight="600" fill="#0F172A">Card Title — 16px SemiBold</text>
+  <text x="684" y="314" font-size="14" fill="#475569">Body Copy — 14px Regular (Line-height 20px)</text>
+  <text x="684" y="348" font-size="12" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#4F46E5">CALL#: QA76.73.C66 • ISBN 978-0262046305</text>
+  <text x="684" y="388" font-size="12" font-weight="600" fill="#64748B">Spacing Scale: 4px • 8px • 12px • 16px • 24px • 32px • 48px</text>
+  <rect x="40" y="444" width="1200" height="280" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="68" y="478" font-size="16" font-weight="700" fill="#0F172A">UI Components &amp; Visual Mood</text>
+  <rect x="68" y="504" width="156" height="44" rx="10" fill="#4F46E5"/>
+  <text x="146" y="531" text-anchor="middle" font-size="14" font-weight="600" fill="#FFFFFF">Primary CTA</text>
+  <rect x="240" y="504" width="156" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="318" y="531" text-anchor="middle" font-size="14" font-weight="600" fill="#0F172A">Secondary</text>
+  <rect x="412" y="510" width="96" height="32" rx="16" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <text x="460" y="530" text-anchor="middle" font-size="12" font-weight="600" fill="#4F46E5">Active Chip</text>
+  <rect x="524" y="510" width="96" height="32" rx="16" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="572" y="530" text-anchor="middle" font-size="12" font-weight="600" fill="#065F46">Available</text>
+  <rect x="636" y="510" width="96" height="32" rx="16" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="684" y="530" text-anchor="middle" font-size="12" font-weight="600" fill="#B45309">Waitlist</text>
+  <rect x="68" y="576" width="540" height="120" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="88" y="606" font-size="13" font-weight="700" fill="#0F172A">Mood Board Keywords</text>
+  <text x="88" y="632" font-size="13" fill="#475569">Crisp Editorial • Calm Academic • High-Contrast Accessibility</text>
+  <text x="88" y="656" font-size="13" fill="#475569">Soft 1px Borders • Generous Whitespace • Zero Table Clutter</text>
+  <rect x="640" y="566" width="568" height="130" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="660" y="584" width="68" height="94" rx="8" fill="#EEF2FF" stroke="#C7D2FE"/>
+  <rect x="674" y="602" width="40" height="6" rx="3" fill="#4F46E5"/>
+  <rect x="674" y="616" width="28" height="6" rx="3" fill="#818CF8"/>
+  <text x="748" y="608" font-size="15" font-weight="700" fill="#0F172A">Designing Data-Intensive Applications</text>
+  <text x="748" y="630" font-size="13" fill="#475569">Martin Kleppmann • Call# QA76.9.D3</text>
+  <rect x="748" y="646" width="84" height="24" rx="12" fill="#ECFDF5"/>
+  <text x="790" y="662" text-anchor="middle" font-size="11" font-weight="600" fill="#065F46">Available</text>
+  <rect x="1074" y="636" width="114" height="38" rx="8" fill="#4F46E5"/>
+  <text x="1131" y="660" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">Reserve</text>
+</svg>
